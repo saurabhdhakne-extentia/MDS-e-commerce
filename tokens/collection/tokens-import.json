@@ -1,0 +1,1006 @@
+{
+  "Brand": {
+    "Mode 1": {
+      "Fonts": {
+        "Inter": {
+          "weight": {
+            "light": {
+              "$type": "dimension",
+              "$value": {
+                "value": 300,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1351"
+              }
+            },
+            "regular": {
+              "$type": "dimension",
+              "$value": {
+                "value": 400,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1352"
+              }
+            },
+            "medium": {
+              "$type": "dimension",
+              "$value": {
+                "value": 500,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1353"
+              }
+            },
+            "semi-bold": {
+              "$type": "dimension",
+              "$value": {
+                "value": 600,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1354"
+              }
+            },
+            "bold": {
+              "$type": "dimension",
+              "$value": {
+                "value": 700,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1355"
+              }
+            }
+          }
+        },
+        "Roboto": {
+          "weight": {
+            "light": {
+              "$type": "dimension",
+              "$value": {
+                "value": 300,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1356"
+              }
+            },
+            "regular": {
+              "$type": "dimension",
+              "$value": {
+                "value": 400,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1357"
+              }
+            },
+            "medium": {
+              "$type": "dimension",
+              "$value": {
+                "value": 500,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1358"
+              }
+            },
+            "semi-bold": {
+              "$type": "dimension",
+              "$value": {
+                "value": 600,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1359"
+              }
+            },
+            "bold": {
+              "$type": "dimension",
+              "$value": {
+                "value": 700,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1360"
+              }
+            }
+          }
+        }
+      },
+      "Scale": {
+        "0": {
+          "$type": "dimension",
+          "$value": {
+            "value": 0,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1361"
+          }
+        },
+        "25": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1362"
+          }
+        },
+        "50": {
+          "$type": "dimension",
+          "$value": {
+            "value": 2,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1363"
+          }
+        },
+        "100": {
+          "$type": "dimension",
+          "$value": {
+            "value": 4,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1364"
+          }
+        },
+        "200": {
+          "$type": "dimension",
+          "$value": {
+            "value": 8,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1365"
+          }
+        },
+        "300": {
+          "$type": "dimension",
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1366"
+          }
+        },
+        "400": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1367"
+          }
+        },
+        "500": {
+          "$type": "dimension",
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1368"
+          }
+        },
+        "600": {
+          "$type": "dimension",
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1369"
+          }
+        },
+        "700": {
+          "$type": "dimension",
+          "$value": {
+            "value": 28,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1370"
+          }
+        },
+        "800": {
+          "$type": "dimension",
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1371"
+          }
+        },
+        "900": {
+          "$type": "dimension",
+          "$value": {
+            "value": 36,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1372"
+          }
+        },
+        "1000": {
+          "$type": "dimension",
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1373"
+          }
+        },
+        "1100": {
+          "$type": "dimension",
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1374"
+          }
+        },
+        "1200": {
+          "$type": "dimension",
+          "$value": {
+            "value": 56,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1375"
+          }
+        },
+        "1300": {
+          "$type": "dimension",
+          "$value": {
+            "value": 64,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1376"
+          }
+        },
+        "1400": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1377"
+          }
+        },
+        "1500": {
+          "$type": "dimension",
+          "$value": {
+            "value": 96,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1378"
+          }
+        },
+        "1600": {
+          "$type": "dimension",
+          "$value": {
+            "value": 128,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1379"
+          }
+        },
+        "1700": {
+          "$type": "dimension",
+          "$value": {
+            "value": 256,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1380"
+          }
+        },
+        "1800": {
+          "$type": "dimension",
+          "$value": {
+            "value": 512,
+            "unit": "px"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:31:1381"
+          }
+        }
+      }
+    }
+  },
+  "Responsive": {
+    "Desktop": {
+      "Frame-Width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1440,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:31:1382"
+        }
+      },
+      "Font": {
+        "Heading": {
+          "H1": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 60,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1383"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 72,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1384"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 72,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1385"
+              }
+            }
+          },
+          "H6": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1386"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1387"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1388"
+              }
+            }
+          },
+          "H2": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1389"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 56,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1390"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 56,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1391"
+              }
+            }
+          },
+          "H3": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1392"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1393"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1394"
+              }
+            }
+          },
+          "H4": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1395"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1396"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1397"
+              }
+            }
+          },
+          "H5": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1398"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 28,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1399"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 28,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1400"
+              }
+            }
+          }
+        },
+        "Copy": {
+          "body-lg": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1401"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1402"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1403"
+              }
+            }
+          },
+          "body": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1404"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1405"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1406"
+              }
+            }
+          },
+          "body-sm": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1407"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1408"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1409"
+              }
+            }
+          },
+          "caption": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 12,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1410"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1411"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1412"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Mobile": {
+      "Frame-Width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 440,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:31:1413"
+        }
+      },
+      "Font": {
+        "Heading": {
+          "H1": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1414"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 56,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1415"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 56,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1416"
+              }
+            }
+          },
+          "H6": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1417"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1418"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1419"
+              }
+            }
+          },
+          "H2": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1420"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1421"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1422"
+              }
+            }
+          },
+          "H3": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1423"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1424"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1425"
+              }
+            }
+          },
+          "H4": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 28,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1426"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1427"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1428"
+              }
+            }
+          },
+          "H5": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1429"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 28,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1430"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 28,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1431"
+              }
+            }
+          }
+        },
+        "Copy": {
+          "body-lg": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1432"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1433"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1434"
+              }
+            }
+          },
+          "body": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1435"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1436"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1437"
+              }
+            }
+          },
+          "body-sm": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1438"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1439"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1440"
+              }
+            }
+          },
+          "caption": {
+            "text-size": {
+              "$type": "dimension",
+              "$value": {
+                "value": 12,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1441"
+              }
+            },
+            "line-height": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1442"
+              }
+            },
+            "paragraph-spacing": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.figma.variableId": "VariableID:31:1443"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

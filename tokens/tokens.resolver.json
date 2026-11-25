@@ -1,0 +1,19 @@
+{
+  "version": "2025.10",
+  "name": "E-commerce screens",
+  "description": "Generated from the Figma file \"E-commerce screens\". Each collection is a set (one mode) or a modifier (one context per mode).",
+  "sets": {
+    "collection": {
+      "sources": [
+        {
+          "$ref": "collection/tokens-import.json"
+        }
+      ]
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/collection"
+    }
+  ]
+}
