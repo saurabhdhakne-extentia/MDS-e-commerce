@@ -1,0 +1,23 @@
+{
+  "$comment": "Text/background pairs checked against WCAG AA. Paths are Semantic token paths; {status} expands to each value below, consistently on both sides of a rule. Pairs below minRatio are reported as warnings and never fail the build.",
+  "minRatio": 4.5,
+  "variables": {
+    "status": ["primary", "error", "information", "warning", "success"]
+  },
+  "rules": [
+    {
+      "text": ["text.default.*"],
+      "background": ["surface.page", "surface.page-secondary", "surface.default", "surface.secondary"]
+    },
+    {
+      "text": ["text.{status}.default", "text.{status}.default-hover"],
+      "background": ["surface.page", "surface.default"]
+    },
+    { "text": ["text.{status}.on-color"], "background": ["surface.{status}.default"] },
+    { "text": ["text.{status}.on-color-hover"], "background": ["surface.{status}.default-hover"] },
+    {
+      "text": ["text.on-color.heading", "text.on-color.body", "text.on-color.caption"],
+      "background": ["surface.primary.default", "surface.primary.default-hover"]
+    }
+  ]
+}
