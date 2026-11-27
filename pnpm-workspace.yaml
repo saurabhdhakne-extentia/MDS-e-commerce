@@ -1,0 +1,21 @@
+packages:
+  - packages/*
+  - apps/*
+minimumReleaseAgeExclude:
+  - '@vitest/mocker@5.1.2'
+  - '@vitest/spy@5.1.2'
+  - eslint-plugin-storybook@10.6.9
+  - vitest@5.1.2
+  - '@storybook/addon-a11y@10.6.9'
+  - '@storybook/addon-docs@10.6.9'
+  - '@storybook/builder-vite@10.6.9'
+  - '@storybook/react-dom-shim@10.6.9'
+  - '@storybook/react-vite@10.6.9'
+  - '@storybook/react@10.6.9'
+  - '@types/react@19.3.3'
+  - storybook-addon-pseudo-states@10.6.9
+  - storybook@10.6.9
+
+# Dependencies allowed to run install scripts.
+allowBuilds:
+  esbuild: true

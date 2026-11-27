@@ -1,0 +1,12 @@
+{
+  "$comment": "Components use only token CSS variables: no hex, named or functional colours, and no raw lengths. Any var() must also be a real token (checked in test/token-usage.test.ts).",
+  "rules": {
+    "color-no-hex": true,
+    "color-named": "never",
+    "function-disallowed-list": ["rgb", "rgba", "hsl", "hsla", "hwb", "lab", "lch", "oklab", "oklch", "color", "color-mix"],
+    "unit-disallowed-list": ["px", "rem", "em", "pt", "pc", "cm", "mm", "in", "q", "ch", "ex", "vh", "vw", "vmin", "vmax"],
+    "declaration-property-value-disallowed-list": {
+      "/^(font-weight|line-height|font-size|font-family|letter-spacing)$/": ["/^(?!var\\().*/"]
+    }
+  }
+}

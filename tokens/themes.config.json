@@ -1,0 +1,16 @@
+{
+  "brands": ["ocean", "natural"],
+  "modes": ["light", "dark"],
+  "defaultBrand": "ocean",
+  "defaultMode": "light",
+  "collections": {
+    "core": "Core",
+    "brand": "Brand",
+    "mode": "Semantic",
+    "responsive": "Responsive"
+  },
+  "responsive": {
+    "base": "desktop",
+    "overrides": [{ "context": "mobile", "media": "(max-width: 767px)" }]
+  }
+}

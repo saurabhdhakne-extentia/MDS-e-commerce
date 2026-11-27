@@ -1,0 +1,19 @@
+name: Setup
+description: Install pnpm, Node and dependencies.
+inputs:
+  registry-url:
+    description: npm registry to authenticate against (for publishing).
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - uses: pnpm/action-setup@v4 # version comes from packageManager in package.json
+    - uses: actions/setup-node@v5
+      with:
+        node-version: 24
+        cache: pnpm
+        registry-url: ${{ inputs.registry-url }}
+        scope: ${{ inputs.registry-url && '@saurabhdhakne-extentia' || '' }}
+    - run: pnpm install --frozen-lockfile
+      shell: bash

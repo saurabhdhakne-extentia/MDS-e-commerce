@@ -1,0 +1,75 @@
+{
+  "version": "2025.10",
+  "name": "MDS - Var setup template",
+  "description": "Generated from the Figma file \"MDS - Var setup template\". Each collection is a set (one mode) or a modifier (one context per mode).",
+  "sets": {
+    "core": {
+      "sources": [
+        {
+          "$ref": "core/mode-1.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "brand": {
+      "contexts": {
+        "ocean": [
+          {
+            "$ref": "brand/ocean.json"
+          }
+        ],
+        "natural": [
+          {
+            "$ref": "brand/natural.json"
+          }
+        ]
+      },
+      "default": "ocean"
+    },
+    "semantic": {
+      "contexts": {
+        "light": [
+          {
+            "$ref": "semantic/light.json"
+          }
+        ],
+        "dark": [
+          {
+            "$ref": "semantic/dark.json"
+          }
+        ]
+      },
+      "default": "light"
+    },
+    "responsive": {
+      "contexts": {
+        "desktop": [
+          {
+            "$ref": "responsive/desktop.json"
+          }
+        ],
+        "mobile": [
+          {
+            "$ref": "responsive/mobile.json"
+          }
+        ]
+      },
+      "default": "desktop"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/core"
+    },
+    {
+      "$ref": "#/modifiers/brand"
+    },
+    {
+      "$ref": "#/modifiers/semantic"
+    },
+    {
+      "$ref": "#/modifiers/responsive"
+    }
+  ]
+}
