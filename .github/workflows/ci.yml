@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_call:
+    inputs:
+      ref:
+        description: Commit to check (used by the tokens workflow).
+        type: string
+        required: false
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ inputs.ref || github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.ref || '' }}
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - name: Build tokens
+        run: pnpm tokens:build
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: Lint
+        run: pnpm lint
+      - name: Test
+        run: pnpm test
+      - name: Build Storybook
+        run: pnpm build-storybook
+      - name: Require a changeset
+        # The Version packages PR consumes changesets, so it has none of its own.
+        if: github.event_name == 'pull_request' && github.head_ref != 'changeset-release/main'
+        run: pnpm changeset status --since=origin/${{ github.base_ref }}
