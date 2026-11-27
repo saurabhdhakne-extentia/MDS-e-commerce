@@ -1,6 +1,6 @@
 {
   "name": "@saurabhdhakne-extentia/tokens",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Design tokens for the MDS multi-brand design system, as CSS variables and a typed list of token names.",
   "type": "module",
   "license": "UNLICENSED",
