@@ -1,7 +1,7 @@
 name: Tokens PR
 
 # Tokens Studio pushes Figma updates to the `tokens` branch. This adds a changeset if the branch has
-# none yet, runs CI on the result, and opens (or refreshes) the pull request into main.
+# none yet, runs CI on the result, and opens (or refreshes) the pull request into the base branch.
 on:
   push:
     branches: [tokens]
@@ -9,6 +9,10 @@ on:
 concurrency:
   group: tokens-pr
   cancel-in-progress: true
+
+env:
+  # Token updates go through develop, like other changes, before develop → main releases them.
+  BASE_BRANCH: develop
 
 permissions:
   contents: write
@@ -26,7 +30,7 @@ jobs:
       - name: Add a changeset if the branch has none
         id: commit
         run: |
-          added=$(git diff --name-only --diff-filter=A origin/main...HEAD -- '.changeset/*.md' | grep -v README.md || true)
+          added=$(git diff --name-only --diff-filter=A origin/${BASE_BRANCH}...HEAD -- '.changeset/*.md' | grep -v README.md || true)
           if [ -z "$added" ]; then
             file=".changeset/tokens-${GITHUB_SHA::7}.md"
             printf -- '---\n"@saurabhdhakne-extentia/tokens": patch\n---\n\nSync design tokens from Figma (%s).\n' "${GITHUB_SHA::7}" > "$file"
@@ -65,9 +69,9 @@ jobs:
           patch release; edit it to minor or major if tokens were added, renamed or removed.
           BODY
           )
-          number=$(gh pr list --head tokens --base main --state open --json number --jq '.[0].number')
+          number=$(gh pr list --head tokens --base "$BASE_BRANCH" --state open --json number --jq '.[0].number')
           if [ -z "$number" ]; then
-            gh pr create --head tokens --base main --title "Update design tokens from Figma" --body "$body"
+            gh pr create --head tokens --base "$BASE_BRANCH" --title "Update design tokens from Figma" --body "$body"
           else
             gh pr edit "$number" --body "$body"
           fi

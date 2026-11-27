@@ -52,5 +52,5 @@ import { Button } from '@saurabhdhakne-extentia/ui';
 ## Workflow
 
 - **Pull requests**: CI installs, builds tokens, typechecks, lints, tests, builds Storybook and checks for a changeset.
-- **Figma updates**: Tokens Studio pushes to the `tokens` branch. A workflow adds a changeset if there is none, runs CI and opens or updates a PR into `main`.
+- **Figma updates**: Tokens Studio pushes to the `tokens` branch. A workflow adds a changeset if there is none, runs CI and opens or updates a PR into `develop`. Merging `develop` into `main` releases it.
 - **Releases**: on `main`, Changesets keeps a "Version packages" PR open. Merging it publishes both packages to GitHub Packages and deploys Storybook to GitHub Pages.
