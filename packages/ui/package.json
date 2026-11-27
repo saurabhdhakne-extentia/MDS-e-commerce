@@ -1,6 +1,6 @@
 {
   "name": "@saurabhdhakne-extentia/ui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React components for the MDS multi-brand design system. Styled only with token CSS variables.",
   "type": "module",
   "license": "UNLICENSED",
