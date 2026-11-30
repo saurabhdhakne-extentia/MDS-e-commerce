@@ -1,10 +1,12 @@
 name: Release
 
 # On main, Changesets keeps a "Version packages" PR open. Merging it publishes both packages to
-# GitHub Packages and deploys Storybook to GitHub Pages.
+# GitHub Packages and deploys Storybook to GitHub Pages. Run it by hand (Actions → Release → Run
+# workflow) to redeploy Storybook without a release.
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: release
@@ -26,20 +28,21 @@ jobs:
           registry-url: https://npm.pkg.github.com
       - name: Version PR or publish
         id: changesets
-        uses: changesets/action@v1
+        # v2 is the release line for Changesets CLI v3: it reads what was published from the CLI's
+        # output file (CHANGESETS_OUTPUT) instead of parsing log lines, which CLI v3 no longer prints.
+        uses: changesets/action@v2
         with:
-          version: pnpm version-packages
-          publish: pnpm release
-          title: Version packages
-          commit: Version packages
+          version-script: pnpm version-packages
+          publish-script: pnpm release
+          pr-title: Version packages
+          commit-message: Version packages
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Read by the .npmrc that actions/setup-node writes for npm.pkg.github.com.
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   storybook:
     needs: release
-    if: needs.release.outputs.published == 'true'
+    if: needs.release.outputs.published == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
